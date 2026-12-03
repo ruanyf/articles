@@ -1,3 +1,6 @@
+1、[文字识别的最佳方法](https://news.ycombinator.com/item?id=43048698)
+
+这是 Hacker News 的一个讨论帖，关于什么是目前文字识别（OCR）的最佳方法，大多数人给出的推荐方法是 AI。
 
 3、
 
