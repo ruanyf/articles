@@ -1,3 +1,30 @@
+1、[@smoores/epub](https://www.npmjs.com/package/@smoores/epub)
+
+操作 Epub 电子书文件的 Node.js 库。
+
+1、[libsearch](https://github.com/thesephist/libsearch)
+
+轻量级的 JS 搜索库，搜索结果按照 TF-IDF 排序。
+
+1、[Mint](https://mint.photo/)
+
+![](https://cdn.beekka.com/blogimg/asset/202511/bg2025112402.webp)
+
+网页的图像编辑器，[代码开源](https://github.com/mosaiq-software/mint)。
+
+
+1、[Shaarli](https://github.com/shaarli/Shaarli)
+
+![](https://cdn.beekka.com/blogimg/asset/202503/bg2025032206.webp)
+
+一个最简化的个人书签应用，使用 PHP 语言开发。
+
+1、[SSLCheck](https://github.com/i04n/sslcheck)
+
+![](https://cdn.beekka.com/blogimg/asset/202507/bg2025070315.webp)
+
+一个简单的 Python 脚本，在命令行检测网站的 SSL 证书是否有效。
+
 1、[文字识别的最佳方法](https://news.ycombinator.com/item?id=43048698)
 
 这是 Hacker News 的一个讨论帖，关于什么是目前文字识别（OCR）的最佳方法，大多数人给出的推荐方法是 AI。
